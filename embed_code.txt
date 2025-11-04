@@ -1,0 +1,8 @@
+Video URL:
+https://whjsgsh36.github.io/player/?list=https://raw.githubusercontent.com/whjsgsh36/51eb3c4c7573e126/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://whjsgsh36.github.io/player/?list=https://raw.githubusercontent.com/whjsgsh36/51eb3c4c7573e126/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/Jj83m20P/Toonworld4all-Haddi-Mera-Buddy-Season-04-Episode-41-01-Zip-your-fly-576p-x265-10bit-Voot-Kids-WEB-DL.jpg
